@@ -93,21 +93,8 @@ itdevintern_test/
 
 Alur request dalam aplikasi ini mengikuti pattern berikut:
 
-```
-Client Request
-    ↓
-[Route Layer]
-    ↓ (routing ke controller)
-[Controller Layer]
-    ↓ (business logic)
-[Repository/Model Layer]
-    ↓ (query database)
-[PostgreSQL Database]
-    ↓ (return data)
-[Controller Layer]
-    ↓ (format response)
-Client Response
-```
+![Flow](docs/flow.png)
+
 
 **Penjelasan Detail:**
 
