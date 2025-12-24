@@ -95,7 +95,6 @@ Alur request dalam aplikasi ini mengikuti pattern berikut:
 
 ![Flow](docs/flow.png)
 
-
 **Penjelasan Detail:**
 
 1. **Client** mengirim HTTP request ke endpoint tertentu
@@ -549,7 +548,3 @@ Sistem Job Position Management API ini menyediakan solusi komprehensif untuk men
 ✅ Validasi duplikasi title  
 ✅ Support untuk JSONB data type (fleksibel)  
 ✅ Transaction handling untuk data consistency
-
----
-
-**Dokumentasi ini dibuat berdasarkan analisis kode yang ada pada tanggal 24 Desember 2024**
